@@ -189,6 +189,5 @@ PHẦN D — CÂU HỎI THƯỜNG GẶP (FAQ) & LƯU Ý THỰC TẾ
 	•	Trước khi bấm Nạp Cấu Hình Lên Router, luôn ưu tiên chọn nút màu xanh 💾 NẠP - Auto Backup. Hệ thống sẽ tự lưu lại toàn bộ hiện trạng cũ của Router; nếu cần quay về trạng thái ban đầu chỉ việc vào Hệ Thống & Backup chọn bản sao lưu vừa tạo và bấm khôi phục.
 📞 THÔNG TIN PHẦN MỀM
 	•	Phiên bản phần mềm: Mikrotik Tuz (Hỗ trợ Windows & macOS — Quản lý lên tới 20 dàn Router)
-	•	Giá hiện đang ưu đãi: 100k/1 năm. - 150k/vĩnh viễn. ưu đãi có hạn
 	•	Link tải: https://github.com/qth1102/Mikrotik-tuz/releases/tag/V1.2.xx
 	
