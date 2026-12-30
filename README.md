@@ -1,4 +1,4 @@
-🚀 MIKROTIK TUZ — TỰ LÀM CHỦ ROUTER MIKROTIK & HỆ THỐNG PROXY CHỈ TRONG 5 PHÚT
+🚀 MIKROTIK TUZ — TỰ LÀM CHỦ ROUTER MIKROTIK & HỆ THỐNG PROXY CỦA CHÍNH MÌNH
 (Mikrotik Tuz chạy mượt trên Windows & macOS — Quản lý tập trung tới 20 dàn Router từ xa)
 PHẦN A — GIỚI THIỆU & LÝ DO NÊN SỞ HỮU NGAY
 1. Bạn có đang gặp những cảnh này?
